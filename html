@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAGANG GROUP - Marketplace UMKM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">DAGANG <span>GROUP</span></div>
+    <nav>
+        <a href="#home">Beranda</a>
+        <a href="#produk">Produk</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+    <button onclick="lihatKeranjang()">
+        🛒 Keranjang (<span id="jumlah">0</span>)
+    </button>
+</header>
+
+<section class="hero" id="home">
+    <h1>Selamat Datang di DAGANG GROUP</h1>
+    <h2>Marketplace untuk Semua Produk UMKM</h2>
+    <p>Dukung usaha lokal dengan membeli produk berkualitas
+       dari para pelaku UMKM.</p>
+    <a href="#produk" class="btn">Mulai Belanja</a>
+</section>
+
+<section class="produk" id="produk">
+    <h2>Produk Unggulan</h2>
+
+    <input type="text" id="cari"
+    placeholder="Cari produk UMKM..."
+    onkeyup="cariProduk()">
+
+    <div class="kategori">
+        <button onclick="filterProduk('Semua')">Semua</button>
+        <button onclick="filterProduk('Makanan')">Makanan</button>
+        <button onclick="filterProduk('Minuman')">Minuman</button>
+        <button onclick="filterProduk('Kerajinan')">Kerajinan</button>
+    </div>
+
+    <div class="product-list" id="daftarProduk"></div>
+</section>
+
+<section class="tentang" id="tentang">
+    <h2>Tentang DAGANG GROUP</h2>
+    <p>
+      DAGANG GROUP merupakan platform perdagangan digital
+      yang membantu pelaku UMKM memasarkan produk secara
+      online agar lebih dikenal masyarakat dan meningkatkan
+      peluang penjualan.
+    </p>
+</section>
+
+<section class="kontak" id="kontak">
+    <h2>Hubungi Kami</h2>
+    <p>Ingin memasarkan produk UMKM Anda?</p>
+    <a href="https://wa.me/6281234567890" class="btn">
+        Hubungi WhatsApp
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 DAGANG GROUP. Mendukung UMKM Indonesia.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
